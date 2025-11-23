@@ -1,0 +1,810 @@
+/*========================================
+             xs device start 
+========================================= */
+@media(max-width: 575.99px) {
+    .navbar-brand {
+        transform: scale(.9);
+        -webkit-transform: scale(.9);
+        -moz-transform: scale(.9);
+        -ms-transform: scale(.9);
+        -o-transform: scale(.9);
+    }
+
+    .navbar-toggler {
+        padding: 5px 6px !important;
+    }
+
+
+    .navbar-nav {
+        margin-top: -2px !important;
+    }
+
+
+
+
+    #banner {
+        padding: 0px 0 0px !important;
+    }
+
+    #banner h1 {
+        font-size: 35px;
+        margin-bottom: 12px;
+        line-height: 110%;
+    }
+
+    #banner p {
+        font-size: 14px;
+        line-height: 22px;
+        margin-bottom: 20px;
+    }
+
+    .banner_text {
+        text-align: center !important;
+    }
+
+    #banner a {
+        font-size: 18px;
+        padding: 13px 35px;
+        margin-bottom: 36px;
+    }
+
+
+    .y_rec {
+        width: 60px;
+        height: 60px;
+    }
+
+
+    .b_rec {
+        width: 50px;
+        height: 50px;
+    }
+
+    /* .banner_img{
+    align-items: flex-end;
+    display: flex;
+} */
+
+    /* .img_2 {
+        transform: scale(0.6);
+        -webkit-transform: scale(0.6);
+        -moz-transform: scale(0.55);
+        -ms-transform: scale(0.6);
+        -o-transform: scale(0.6);
+        border-top-left-radius: 0% !important;
+    } */
+
+    .p_rec {
+        width: 80px;
+        height: 80px;
+    }
+
+    .img_3 {
+        margin-left: 0px;
+    }
+
+
+
+
+    #success {
+        margin-top: 70px;
+    }
+
+    .success_bg {
+        padding: 45px 0 18px 50px;
+        /* text-align: center; */
+    }
+
+    .success_txt p {
+        font-size: 31px;
+        margin-bottom: 20px;
+    }
+
+    .success_txt h3 {
+        font-size: 23px;
+    }
+
+    .success_small h3 {
+        font-size: 41px;
+    }
+
+    .success_small p {
+        font-size: 18px;
+        margin: 11px 0;
+    }
+
+    .success_small {
+        margin-bottom: 27px;
+    }
+
+
+    #service {
+        padding: 70px 0 28px;
+    }
+
+    .service_head h2 {
+        margin-bottom: 20px !important;
+        font-size: 35px;
+    }
+
+    .service_head p {
+        font-size: 15px;
+        line-height: 23px;
+    }
+
+    .service_col {
+        padding: 30px 10px;
+        margin-bottom: 22px;
+    }
+
+    .service_col img {
+        transform: scale(.8);
+    }
+
+    .service_col h3 {
+        margin: 20px 20px !important;
+    }
+
+    .service_col p {
+        font-size: 15px;
+        line-height: 20px;
+    }
+
+
+
+
+    #work {
+        padding: 70px 0;
+    }
+
+    .service_head h2 {
+        margin-bottom: 13px !important;
+    }
+
+    .work_col {
+        margin-top: 23px;
+    }
+
+    .work_text {
+        padding: 25px 20px;
+    }
+
+    .work_text p {
+        font-size: 15px;
+        padding-bottom: 0px;
+        line-height: 24px;
+    }
+
+
+
+
+    #agenc {
+        padding: 70px 0 35px;
+    }
+
+    .agenc_txt h3 {
+        font-size: 35px;
+    }
+
+    .agenc_txt p {
+        font-size: 15px;
+        line-height: 24px;
+        margin: 20px 0 35px;
+    }
+
+    .agenc_col {
+        margin-bottom: 35px;
+    }
+
+    .agenc_col p {
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+
+
+
+    .agenc_pur {
+        height: 90px;
+        width: 90px;
+    }
+
+    .agenc_bl {
+        height: 170px;
+        width: 170px;
+    }
+
+    /* .agenc_img2 img {
+        border-bottom-right-radius: 100px;
+        transform: scale(.55);
+        margin-top: -122px;
+        margin-left: -19px;
+    } */
+
+
+
+    #client {
+        padding: 60px 0 60px;
+    }
+
+    .client_row {
+        margin-top: 0px;
+    }
+
+    .client_col {
+        padding: 38px 35px;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    .client_btn {
+        display: none !important;
+    }
+
+
+
+    #design {
+        padding: 70px 0;
+        background: var(--forth_color);
+    }
+
+    .design_txt {
+        margin-top: 0px;
+    }
+
+    .footer_row {
+        padding: 0px;
+    }
+
+    .design_form {
+        padding: 35px 16px;
+        width: 97%;
+        margin-top: 30px;
+    }
+
+    .design_form h4 {
+        margin-bottom: 10px;
+        font-size: 25px;
+    }
+
+    .design_form label {
+        margin-bottom: 3px;
+    }
+
+    .design_form form input {
+        padding: 10px 0 10px 12px;
+    }
+
+    .design_form a {
+        padding: 13px 51px;
+        font-size: 19px;
+    }
+
+    .contact1 p {
+        font-size: 15px;
+        line-height: 24px;
+    }
+
+    .contact1 {
+        padding-right: 0px;
+    }
+
+    .contact2 h6 {
+        margin-bottom: 5px;
+    }
+
+    .contact2 p {
+        padding-bottom: 0px;
+        line-height: 39px;
+    }
+
+    .contact2 {
+        margin-bottom: 0px;
+    }
+
+    .contact2 {
+        margin-top: 18px;
+    }
+
+    .copyright {
+        text-align: center;
+    }
+
+    footer {
+        padding: 70px 0 0;
+    }
+
+}
+
+
+
+
+/*========================================
+             sm device end 
+========================================= */
+/*========================================
+             xs extra device start 
+========================================= */
+@media (min-width: 400px) and (max-width: 575.99px) {
+
+    .y_rec {
+        width: 100px;
+        height: 100px;
+    }
+
+
+    .b_rec {
+        width: 80px;
+        height: 80px;
+    }
+
+    .p_rec {
+
+        width: 150px;
+        height: 150px;
+    }
+
+
+    
+    .agenc_pur {
+        height: 120px;
+        width: 120px;
+    }
+
+    .agenc_bl {
+        height: 220px;
+        width: 220px;
+
+        /* width: 100%;
+        height: auto; */
+    }
+
+
+}
+
+/*========================================
+             xs extra device end 
+========================================= */
+/*========================================
+             sm device start 
+========================================= */
+@media (min-width: 576px) and (max-width: 767px) {
+
+
+    .navbar-toggler {
+        padding: 10px 10px !important;
+    }
+
+    #banner a {
+        margin-bottom: 36px;
+    }
+
+    #banner h1 {
+        font-size: 45px;
+        margin-bottom: 12px;
+        line-height: 110%;
+    }
+
+    #banner {
+        padding: 70px 0 !important;
+    }
+
+
+    #banner p {
+        font-size: 16px;
+        line-height: 22px;
+        margin-bottom: 20px;
+    }
+
+
+    .success_small {
+        margin-top: 27px;
+    }
+
+    .work_col {
+        margin-top: 23px;
+    }
+
+    .client_btn {
+        display: none !important;
+    }
+
+    #client {
+        padding: 60px 0 60px;
+    }
+
+    .client_row {
+        margin-top: 0px;
+    }
+
+    .client_col {
+        padding: 38px 35px;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    #design {
+        /* padding: 70px 0; */
+        background: var(--forth_color);
+    }
+
+    .design_txt {
+        margin-top: 0px;
+    }
+
+    .design_form {
+        padding: 35px 16px;
+        width: 97%;
+        margin-top: 30px;
+    }
+
+    .design_form a {
+        padding: 16px 28px;
+    }
+
+
+    .copyright {
+        text-align: center;
+    }
+
+    .footer_row {
+        padding: 0px;
+    }
+
+    footer {
+        padding: 70px 0 0;
+    }
+
+    .contact1 p {
+        font-size: 15px;
+        line-height: 24px;
+    }
+
+    .contact1 {
+        padding-right: 0px;
+    }
+
+    .contact2 h6 {
+        margin-bottom: 5px;
+    }
+
+    .contact2 p {
+        padding-bottom: 0px;
+        line-height: 39px;
+    }
+
+    .contact2 {
+        margin-bottom: 0px;
+    }
+
+    .contact2 {
+        margin-top: 18px;
+    }
+
+    .contact1 img {
+        transform: scale(.8);
+        -webkit-transform: scale(.8);
+        -moz-transform: scale(.8);
+        -ms-transform: scale(.8);
+        -o-transform: scale(.8);
+    }
+
+
+
+    .agenc_pur {
+        height: 150px;
+        width: 150px;
+    }
+
+    .agenc_bl {
+        height: 300px;
+        width: 300px;
+    }
+
+    .agenc_col {
+        margin-bottom: 35px;
+    }
+}
+
+/*========================================
+             sm device end 
+========================================= */
+/*========================================
+             md device start 
+========================================= */
+@media(min-width: 768px) and (max-width: 991px) {
+
+    .banner_text {
+        margin-bottom: 30px;
+    }
+
+    .service_col h3 {
+        margin: 20px 20px !important;
+    }
+
+    .service_col p {
+        line-height: 22px;
+    }
+
+    .service_col {
+        padding: 37px 20px;
+        margin-bottom: 20px;
+    }
+
+
+    .client_btn {
+        display: none !important;
+    }
+
+    #client {
+        padding: 60px 0 60px;
+    }
+
+    .client_row {
+        margin-top: 0px;
+    }
+
+    .client_col {
+        padding: 38px 35px;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    #design {
+        /* padding: 70px 0; */
+        background: var(--forth_color);
+    }
+
+    .design_txt {
+        margin-top: 0px;
+    }
+
+    .design_form {
+        padding: 35px 16px;
+        width: 97%;
+        margin-top: 30px;
+    }
+
+    .design_form a {
+        padding: 16px 28px;
+    }
+
+    .footer_row {
+        padding: 0px;
+    }
+
+    footer {
+        padding: 70px 0 0;
+    }
+
+    .contact2 {
+        margin-bottom: 0px;
+    }
+
+    .contact2 {
+        margin-top: 18px;
+    }
+
+    .copyright {
+        text-align: center;
+    }
+
+
+
+    .agenc_pur {
+        height: 120px;
+        width: 120px;
+    }
+
+    .agenc_bl {
+        height: 150px;
+        width: 150px;
+    }
+
+    .agenc_col {
+        margin-bottom: 35px;
+    }
+
+    .agenc_txt p {
+        font-size: 14px;
+        line-height: 20px;
+        margin: 0px 0 23px;
+    }
+
+    .agenc_col h4 {
+        margin: 13px 0 10px !important;
+        font-size: 23px;
+    }
+
+    .agenc_col p {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .agenc_col {
+        margin-bottom: 17px;
+    }
+
+    #agenc {
+        padding: 80px 0;
+    }
+
+
+}
+
+/*========================================
+             md device end 
+========================================= */
+
+/*========================================
+             lg device start 
+========================================= */
+@media(min-width: 992px) and (max-width: 1199px) {
+
+    .navbar .navbar-nav .nav-item .nav-link {
+        margin: 0 10px;
+    }
+
+
+
+
+    #banner h1 {
+        font-size: 70px;
+    }
+
+    #banner {
+        padding: 80px 0 135px;
+    }
+
+    .banner_text {
+        margin-bottom: 30px;
+    }
+
+
+    .p_rec {
+        height: 180px;
+        width: 180px;
+    }
+
+    .y_rec {
+        width: 110px;
+        height: 110px;
+    }
+
+    .b_rec {
+        width: 74px;
+        height: 74px;
+    }
+
+
+
+    .service_col {
+        padding: 34px 10px;
+        margin-bottom: 20px;
+    }
+
+    .service_col h3 {
+        margin: 20px 20px !important;
+    }
+
+    .service_col p {
+        font-size: 15px;
+        line-height: 23px;
+    }
+
+
+
+    .agenc_pur {
+        height: 125px;
+        width: 125px;
+    }
+
+    .agenc_bl {
+        height: 180px;
+        width: 180px;
+    }
+
+
+    .client_col {
+        padding: 25px 20px;
+        margin-top: 150px;
+    }
+    .client_col2 {
+        margin-top: 0;
+        position: relative;
+    }
+    .client_col p {
+        font-size: 16px;
+        line-height: 23px;
+    }
+    .client_btn {
+        left: 80px;
+    }
+
+
+
+    #design {
+        padding: 120px 0;
+    }
+
+    .design_form a {
+        padding: 13px 40px;
+    }
+
+
+    #agenc {
+        padding: 100px 0;
+    }
+
+
+
+    .service_head p {
+        font-size: 15px;
+        line-height: 26px;
+    }
+
+
+    .contact2 p {
+        font-size: 16px;
+        padding-bottom: 10px;
+        line-height: 26px;
+    }
+    .contact2 h6 {
+        margin-bottom: 44px;
+        font-size: 20px;
+        line-height: 26px;
+    }
+
+
+
+    #work {
+        padding: 100px 0;
+    }
+
+
+
+    .footer_row {
+        border-bottom: 2px solid #E8E8E8;
+        padding: 94px 9px;
+    }
+
+}
+
+
+/*========================================
+             lg device end 
+========================================= */
+/*========================================
+             xl device start 
+========================================= */
+@media(min-width: 1200px) and (max-width: 1399px){
+    .client_btn {
+        left: 120px;
+    }
+
+
+
+    .agenc_pur {
+        background: var(--primary_color);
+        height: 150px;
+        width: 150px;
+        border-top-right-radius: 100px;
+    }
+
+    .agenc_bl {
+        background: #4A92FF;
+        height: 215px;
+        width: 215px;
+        border-bottom-left-radius: 100px;
+    }
+}
+
+/*========================================
+             xl device end 
+========================================= */
+/*========================================
+             md device start 
+========================================= */
+/*========================================
+             md device end 
+========================================= */
